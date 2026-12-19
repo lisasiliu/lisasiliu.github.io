@@ -8,21 +8,20 @@ redirect_from:
 
 ### About Me
 
-Hi! I'm Lisa, a master's student in Computer Science at [New York University](https://www.nyu.edu/). I previously received my B.S. in Computer Science from the [University of California, San Diego](https://ucsd.edu/).
+Hi! I'm Lisa, a second-year master's student in Computer Science at [New York University](https://www.nyu.edu/). I previously received my B.S. in Computer Science from the [University of California, San Diego](https://ucsd.edu/).
 
-My research interests lie in **theoretical machine learning and algorithms**, particularly learning theory, online algorithms, and graph algorithms. I'm interested in understanding what algorithms can guarantee when information is limited, imperfect, or arrives sequentially.
+My research interests lie in **theoretical machine learning and algorithms**, particularly learning theory, online algorithms, and graph algorithms. I'm interested in understanding what algorithms can guarantee when information is limited, imperfect, or arrives sequentially. Currently, I am advised by [Prof. Aaron Bernstein](https://wp.nyu.edu/tandonschoolofengineering-aaronbernstein/) at NYU and [Prof. Russell Impagliazzo](https://cseweb.ucsd.edu/~russell/) at UC San Diego.
 
-I am very grateful to be advised by [Prof. Aaron Bernstein](https://wp.nyu.edu/tandonschoolofengineering-aaronbernstein/) at NYU and [Prof. Russell Impagliazzo](https://cseweb.ucsd.edu/~russell/) at UC San Diego. During my undergraduate studies, I also had the pleasure of working with [Prof. Jingbo Shang](https://shangjingbo1226.github.io/) on applied LLM research.
 
-I am always happy to chat and open to research collaborations. Feel free to reach out at [lisa.liu@nyu.edu](mailto:lisa.liu@nyu.edu)! ⸜(｡˃ ᵕ ˂ )⸝♡
+I am always happy to chat and looking for research collaborations. Feel free to reach out at [lisa.liu@nyu.edu](mailto:lisa.liu@nyu.edu)! ⸜(｡˃ ᵕ ˂ )⸝♡
 
 ### News
 
-- **Spring 2027:** I'll be spending the spring in Toulouse, France, doing a research internship with [Prof. Rufin VanRullen](https://rufinv.github.io/) at [ANITI](https://aniti.univ-toulouse.fr/en/)! 🇫🇷
+- **December 2027:** I'll be spending this upcoming spring semester in Toulouse, France, doing a research internship with [Prof. Rufin VanRullen](https://rufinv.github.io/) at [ANITI](https://aniti.univ-toulouse.fr/en/)! I'll be exploring connections between global workspace theory, world models, and reinforcement learning.
 
-- **Nov 2026:** Our preprint, [*Language as Trait, Politeness as Strategy*](https://arxiv.org/abs/2611.09768), is now available on arXiv!
+- **November 2026:** Our preprint, [*Language as Trait, Politeness as Strategy*](https://arxiv.org/abs/2611.09768), is now available on arXiv!
 
-- **2026:** Our paper [*LURK Werewolf: Evaluating Linguistic Bias in Large Language Models*](https://doi.org/10.1109/COG67430.2026.11778760) appeared at IEEE CoG 2026!
+- **August 2026:** Our paper [*LURK Werewolf: Evaluating Linguistic Bias in Large Language Models*](https://doi.org/10.1109/COG67430.2026.11778760) appeared at IEEE CoG 2026!
 
 ### Publications & Preprints
 
