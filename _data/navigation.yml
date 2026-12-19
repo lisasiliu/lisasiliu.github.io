@@ -8,6 +8,8 @@ main:
   - title: "Teaching"
     url: /teaching/ 
     
+  - title: "Misc."
+    url: /fun/
   # - title: "Publications"
   #   url: /publications/
 

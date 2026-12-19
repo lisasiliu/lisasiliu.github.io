@@ -11,8 +11,8 @@ locale                   : "en-US"
 title                    : "Lisa Liu"
 title_separator          : "-"
 name                     : &name "Lisa Liu"
-description              : &description "Aspiring researcher in game AI, reinforcement learning, and probabilistic reasoning ૮꒰ ˶• ༝ •˶꒱ა ♡"
-url                      : https://lisasiliu.github.io
+description              : &description "Learning Theory and Algorithms ૮꒰ ˶• ༝ •˶꒱ა ♡"
+desurl                   : https://lisasiliu.github.io
 baseurl                  : "/" 
 repository               : "lisasiliu/lisasiliu.github.io"
 
@@ -24,7 +24,7 @@ author:
   avatar           : "profile.png"
   name             : "Lisa Liu"
   pronouns         : "she/her"  
-  bio              : "Computer Science @ UC San Diego"
+  bio              : "Computer Science @ NYU, USCD"
   location         : # "San Diego, CA"
   employer         : # "University of California, San Diego"
   uri              : # URL
