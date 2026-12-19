@@ -5,8 +5,6 @@ permalink: /teaching/
 author_profile: true
 ---
 
-# Teaching
-
 ### New York University
 *Peer Tutor, OASIS*
 

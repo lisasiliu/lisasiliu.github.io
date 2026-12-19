@@ -6,8 +6,6 @@ redirect_from:
   - /about.html
 ---
 
-### About Me
-
 Hi! I'm Lisa, a second-year master's student in Computer Science at [New York University](https://www.nyu.edu/). I previously received my B.S. in Computer Science with honors from the [University of California, San Diego](https://ucsd.edu/).
 
 My research interests lie in **theoretical machine learning and algorithms**, particularly learning theory, online algorithms, and graph algorithms. I'm interested in understanding what algorithms can guarantee when information is limited, imperfect, or arrives sequentially. Currently, I am advised by [Prof. Aaron Bernstein](https://wp.nyu.edu/tandonschoolofengineering-aaronbernstein/) at NYU and [Prof. Russell Impagliazzo](https://cseweb.ucsd.edu/~russell/) at UC San Diego.
